@@ -1,0 +1,10 @@
+/*
+!/.gitignore
+!/README.md
+!/LICENSE-EULA.txt
+!/capturas/
+!/descarga/
+/capturas/*
+!/capturas/*.png
+/descarga/*
+!/descarga/I-G-Atomic.zip
