@@ -50,7 +50,7 @@ I-G Atomic es un **programa asistente**: ordena tu información, te avisa y te g
 * **🤝 Cuentas en común:** busca en el perfil que abras si lo sigue alguien que conoces.
 * **🔤 Tus palabras:** señala los perfiles que mencionan lo que no quieres ver, como «casino» o «cripto».
 * **🚦 Alerta de color:** mientras navegas, te dice de un vistazo si esa cuenta te sigue.
-* **🪟 Modo Mini:** una franja pequeña que flota sobre tu navegador.
+* **📌 Modo Mini:** una franja pequeña que flota sobre tu navegador.
 * **💾 Continúa cuando quieras:** cierra la app y sigue otro día donde ibas.
 
 ---
@@ -105,7 +105,7 @@ Enciéndela y navega como siempre. Al abrir un perfil, el color te lo dice todo:
 <img src="capturas/alerta-se-siguen.png" alt="Alerta verde con todas las señales" width="320">
 </div>
 
-## 🪟 Modo Mini
+## 📌 Modo Mini
 
 Pequeño, discreto y siempre a la vista.
 
