@@ -190,7 +190,7 @@ Get-FileHash I-G-Atomic.zip
 Debe mostrar este SHA-256:
 
 ```text
-01BD94C873B3B839F6CA26E285340834CAE144C2625B88745DC2C887FE86B159
+D1E4FAF2A2C193E2A6A5280CD21E3C04B5D449C9F9E0B4F1979EC2AEDA676795
 ```
 
 </details>
@@ -217,6 +217,6 @@ Debe mostrar este SHA-256:
 
 Gratuito (freeware). Creado por **Santiago Sierra (sierra.rar)**. Condiciones de uso en [`LICENSE-EULA.txt`](LICENSE-EULA.txt).
 
-App nativa de Windows hecha con C y [Blood](https://blood-lang.org), Copyright (c) 2026 Anomaly, licencia MIT. Los avisos de terceros están en la licencia.
+App nativa de Windows hecha con C y [Blood](https://blood-lang.org). Los avisos de terceros están en la licencia.
 
 <sub>App independiente, sin relación con Instagram ni con Meta. Instagram es una marca de Meta Platforms, Inc.</sub>
