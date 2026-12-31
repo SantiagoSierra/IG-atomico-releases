@@ -4,16 +4,18 @@
 
 ### Tu asistente para limpiar Instagram, paso a paso y a tu ritmo.
 
-![Versión](https://img.shields.io/badge/versi%C3%B3n-0.1-e8203f?style=for-the-badge)
+![Versión](https://img.shields.io/badge/versi%C3%B3n-0.2%20estable-e8203f?style=for-the-badge)
 ![Windows 10 / 11](https://img.shields.io/badge/Windows-10%20%7C%2011-0078D7?style=for-the-badge&logo=windows&logoColor=white)
 ![Gratis](https://img.shields.io/badge/precio-gratis-479a55?style=for-the-badge)
 ![Privacidad](https://img.shields.io/badge/tus%20datos-en%20tu%20PC-6b4fa0?style=for-the-badge)
 
 <br>
 
-[![Descargar I-G Atomic](https://img.shields.io/badge/📥%20DESCARGAR%20GRATIS-Versión%200.1-2ea44f?style=for-the-badge)](https://github.com/SantiagoSierra/IG-atomico-releases/raw/main/descarga/I-G-Atomic.zip)
+[![Descargar I-G Atomic](https://img.shields.io/badge/📥%20DESCARGAR%20GRATIS-Versión%200.2%20estable-2ea44f?style=for-the-badge)](https://github.com/SantiagoSierra/IG-atomico-releases/raw/main/descarga/I-G-Atomic.zip)
 
 <sub>Sin instalación · Sin contraseña · Sin anuncios · Un solo archivo `.zip`</sub>
+
+<sub><a href="#novedades">✨ Novedades de la 0.2</a></sub>
 
 <br><br>
 
@@ -23,7 +25,7 @@
 &nbsp;
 <img src="capturas/lista-final.png" alt="Lista final con la detección encendida" width="270">
 
-<sub>Todas las cuentas de las capturas son inventadas.</sub>
+<sub>Todas las cuentas de las capturas son inventadas. Las imágenes son de la 0.1; la 0.2 conserva el mismo diseño.</sub>
 
 </div>
 
@@ -46,12 +48,14 @@ I-G Atomic es un **programa asistente**: ordena tu información, te avisa y te g
 ## 🚀 Qué hace por ti
 
 * **👥 Quién no te sigue:** compara tus seguidos con tus seguidores y te muestra la lista.
+* **📉 Quién dejó de seguirte:** carga un ZIP nuevo y verás quién falta, quién es nuevo y quién cambió de nombre.
+* **🧠 Memoria:** te avisa si ya seguías esa cuenta y la dejaste, para que no la sigas otra vez sin querer.
 * **⭐ Cuida a los tuyos:** a tus mejores amigos los señala y no los marca para quitar.
 * **🤝 Cuentas en común:** busca en el perfil que abras si lo sigue alguien que conoces.
 * **🔤 Tus palabras:** señala los perfiles que mencionan lo que no quieres ver, como «casino» o «cripto».
 * **🚦 Alerta de color:** mientras navegas, te dice de un vistazo si esa cuenta te sigue.
 * **📌 Modo Mini:** una franja pequeña que flota sobre tu navegador.
-* **💾 Continúa cuando quieras:** cierra la app y sigue otro día donde ibas.
+* **💾 Continúa cuando quieras:** cierra la app y sigue otro día donde ibas. Tus decisiones se conservan al cargar otro ZIP.
 
 ---
 
@@ -65,6 +69,18 @@ I-G Atomic es un **programa asistente**: ordena tu información, te avisa y te g
 > **Al pedir tu ZIP, elige:** solo **Seguidores y seguidos** · formato **JSON** · **Desde el principio**.
 
 **¿Windows muestra un aviso?** Es posible que diga que el autor es desconocido, porque la app no tiene firma digital. Comprueba que la descargaste de esta página y elige **Más información → Ejecutar de todas formas**.
+
+---
+
+## 📉 ¿Quién dejó de seguirte?
+
+Un solo ZIP no lo dice, porque quien se va desaparece de la lista. La app compara dos:
+
+1. Carga tu ZIP como siempre.
+2. Pide otro más adelante, por ejemplo al mes, también **Desde el principio**.
+3. Cárgalo: la app lo compara sola con tu lista anterior.
+
+> **Ya no aparece** no siempre significa que te dejó de seguir: pudo cerrar su cuenta o ser alguien a quien bloqueaste. Se sabe entre qué fechas ocurrió, no el día exacto.
 
 ---
 
@@ -94,10 +110,12 @@ Enciéndela y navega como siempre. Al abrir un perfil, el color te lo dice todo:
 
 | Color | Qué significa |
 |---|---|
-| 🔴 **Rojo** | No te sigue, tiene tus palabras negativas o sigue a muy pocas cuentas |
-| 🟠 **Ámbar** | Hay señales a favor y en contra, o faltan datos en tu ZIP |
+| 🔴 **Rojo** | No te sigue o dejó de seguirte, tiene tus palabras negativas o sigue a muy pocas cuentas |
+| 🟠 **Ámbar** | Ya la seguías y la dejaste, hay señales a favor y en contra, o faltan datos en tu ZIP |
 | 🟢 **Verde** | Se siguen mutuamente o tiene tus palabras positivas |
 | 🟣 **Malva** | Nada especial |
+
+La memoria se basa en tus ZIP y en lo que hagas con la app. De lo anterior no hay registro.
 
 <div align="center">
 <img src="capturas/alerta-no-te-sigue.png" alt="Alerta roja con todas las señales" width="320">
@@ -127,8 +145,8 @@ No necesitas un tutorial. En el inicio encuentras, en lenguaje sencillo, cómo p
 
 * **No recopilamos nada** ni subimos nada a la nube. No hay cuentas, anuncios ni estadísticas de uso.
 * **Nunca te pedimos tu contraseña** de Instagram.
-* **De tu ZIP solo leemos** seguidores, seguidos, mejores amigos y solicitudes enviadas. Si trae mensajes o fotos, no los abrimos y te sugerimos pedir uno más pequeño.
-* **Tu avance se queda en tu PC**, cifrado con tu usuario de Windows. Lo borras con **Empezar desde cero**.
+* **De tu ZIP solo leemos** seguidores, seguidos, mejores amigos, solicitudes enviadas y cuentas que dejaste de seguir hace poco. Si trae mensajes o fotos, no los abrimos y te sugerimos pedir uno más pequeño.
+* **No guardamos tus ZIP.** Tu avance, la última lista leída y la memoria de cuentas **se quedan en tu PC**, cifrados con tu usuario de Windows. Los borras con **Empezar desde cero**.
 * **La alerta descarta lo que lee.** Compara el perfil que tienes abierto con tus listas y tus palabras. No lee tus mensajes directos.
 * **El reporte es opcional.** Lo creas tú, en la carpeta que elijas. Contiene nombres de usuario: compártelo solo con quien confíes.
 
@@ -170,9 +188,23 @@ No necesita instalar nada más.
 
 ## 🗂️ Versiones
 
-| Versión | Fecha | Novedades |
-|:---:|:---:|---|
-| **0.1** | 30 dic 2026 | Primera versión pública |
+| Versión | Estado | Fecha | Novedades | Descarga |
+|:---:|:---:|:---:|---|:---:|
+| **0.2** | ✅ **Estable** | 31 dic 2026 | Quién dejó de seguirte, alerta con memoria y decisiones que se conservan | [ZIP](https://github.com/SantiagoSierra/IG-atomico-releases/raw/main/descarga/I-G-Atomic.zip) |
+| **0.1** | Anterior | 30 dic 2026 | Primera versión pública | [ZIP](https://github.com/SantiagoSierra/IG-atomico-releases/raw/d42e296b300177b6a5b7640118214b610dcc7702/descarga/I-G-Atomic.zip) |
+
+<a id="novedades"></a>
+
+### ✨ Novedades de la 0.2
+
+* **Comparación entre ZIP:** quién falta, quién es nuevo y quién parece haber cambiado de nombre.
+* **Se fue pronto:** señala a quien te siguió tres meses o menos.
+* **Alerta con memoria:** «Ya la seguías», con la fecha y el motivo si constan, y «Ya no te sigue», con las fechas entre las que ocurrió.
+* **Sin repetir trabajo:** al cargar otro ZIP se conserva a quién marcaste y a quién decidiste mantener.
+* **Orden:** primero lo más antiguo o lo más reciente.
+* **Resumen:** totales de cada ZIP, tus cuentas por años y quién siguió primero.
+
+**¿Vienes de la 0.1?** Tu avance se abre en la 0.2 sin hacer nada. Si más tarde vuelves a la 0.1, perderás la memoria, el historial y las comparaciones. Te recomendamos la 0.2.
 
 La app no se actualiza sola: las versiones nuevas se publican en esta página. Para actualizar, descarga el ZIP y reemplaza la carpeta. Tu avance se conserva.
 
@@ -190,8 +222,10 @@ Get-FileHash I-G-Atomic.zip
 Debe mostrar este SHA-256:
 
 ```text
-6BB100F7267913D9A73DCD68ED57469F9CEF86DE336347D0A776C6F51370A6C8
+E070F82F905C3561C25112BD4DC09756891B891E55A2A8D6FF536D42A94A6CDC
 ```
+
+Es el de la 0.2. El de la 0.1 es `6BB100F7267913D9A73DCD68ED57469F9CEF86DE336347D0A776C6F51370A6C8`.
 
 </details>
 
